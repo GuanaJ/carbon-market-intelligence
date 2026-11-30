@@ -823,5 +823,13 @@
     "cea": 87.26,
     "ceaVolume": "270.06万吨",
     "ceaTurnover": "2.39亿元"
+  },
+  {
+    "date": "2026-11-30",
+    "ccer": 90.71,
+    "ccerVolume": 155000,
+    "cea": 87.01,
+    "ceaVolume": "184.87万吨",
+    "ceaTurnover": "1.59亿元"
   }
 ]
