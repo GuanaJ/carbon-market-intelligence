@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T18:14:10.420Z",
-  "beijingTime": "2026-12-05 02:14",
-  "status": "partial",
+  "generatedAt": "2026-12-05T18:17:30.219Z",
+  "beijingTime": "2026-12-06 02:17",
+  "status": "official-direct",
   "source": {
     "name": "全国碳市场公开交易系统",
     "url": "https://shyx.cneeex.com/assets/json/dailyov.json",
@@ -19,10 +19,10 @@
     "unit": "元/吨"
   },
   "ccer": {
-    "tradeDate": "2026-11-30",
-    "average": 90.71,
-    "volumeTco2e": 155000,
-    "changePct": 5,
+    "tradeDate": "2026-12-04",
+    "average": 87.51,
+    "volumeTco2e": 336091,
+    "changePct": 1.41,
     "unit": "元/吨"
   }
 }
