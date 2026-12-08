@@ -15,7 +15,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "待人工核验",
     "firstSeenAt": "2026-08-21 17:36",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "当前",
@@ -128,20 +128,20 @@
   {
     "date": "当前",
     "title": "北京代表点气象",
-    "value": "-5.1℃ · 降水0mm · 风速9.7km/h",
+    "value": "-7.4℃ · 降水0mm · 风速1km/h",
     "source": "Open-Meteo",
     "url": "https://api.open-meteo.com/v1/forecast?latitude=39.9&longitude=116.4&current=temperature_2m,precipitation,wind_speed_10m&timezone=Asia%2FShanghai",
     "tag": "气象",
     "module": "碳价外部影响因素",
     "naturalKey": "40d8be334a55af18681ecb043fd1ba37",
-    "contentHash": "fa74f1d9de838eb041343325240669da05fbcc8ff82107e1446127a83f5d2e6c",
+    "contentHash": "33f22e2020709fd7895cde0d10f34d7d6ab6b71e167a4d8190802523b1c7b47f",
     "publisher": "Open-Meteo",
     "publishedAt": null,
-    "fetchedAt": "2026-12-08 07:08",
+    "fetchedAt": "2026-12-09 05:30",
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-08-21 17:36",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "当前",
@@ -231,7 +231,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-09-23 22:19",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "当前",
@@ -249,7 +249,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-10-27 00:15",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "当前",
@@ -285,7 +285,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-11-06 01:31",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "当前",
@@ -303,7 +303,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-11-07 00:52",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "当前",
@@ -321,7 +321,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-11-26 03:30",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "当前",
@@ -339,7 +339,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-11-26 03:30",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "当前",
@@ -357,7 +357,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-12-03 19:51",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "12-26",
@@ -432,6 +432,78 @@
     "lastSeenAt": "2026-09-02 21:46"
   },
   {
+    "date": "12-08",
+    "title": "全国CEA日行情",
+    "value": "91.07元/吨 · 247.76万吨",
+    "source": "上海环境能源交易所",
+    "url": "https://shyx.cneeex.com/assets/json/dailyov.json",
+    "tag": "CEA",
+    "module": "市场行情数据库",
+    "naturalKey": "86d15ca5cf8a3fc99fa37d37ea283293",
+    "contentHash": "a9b9a512d1d6e67c447e94003c95e123b8a3f56e0cd4d2bb349c542e0c6c5a2b",
+    "publisher": "上海环境能源交易所",
+    "publishedAt": "2026-12-08",
+    "fetchedAt": "2026-12-09 05:30",
+    "parserVersion": "2026.08.21-v3",
+    "verificationStatus": "自动核验",
+    "firstSeenAt": "2026-12-09 05:30",
+    "lastSeenAt": "2026-12-09 05:30"
+  },
+  {
+    "date": "12-08",
+    "title": "全国CCER日行情",
+    "value": "90.00元/吨 · 62,792吨",
+    "source": "全国CCER交易系统",
+    "url": "https://www.ccer.com.cn/",
+    "tag": "CCER",
+    "module": "市场行情数据库",
+    "naturalKey": "5b3414fb970df47c75e84c3e6e629340",
+    "contentHash": "50a3220f827656393d1286a883713a0017a8f0500063bd686dadb46749599cf7",
+    "publisher": "全国CCER交易系统",
+    "publishedAt": "2026-12-08",
+    "fetchedAt": "2026-12-09 05:30",
+    "parserVersion": "2026.08.21-v3",
+    "verificationStatus": "自动核验",
+    "firstSeenAt": "2026-12-09 05:30",
+    "lastSeenAt": "2026-12-09 05:30"
+  },
+  {
+    "date": "12-08",
+    "title": "欧洲中央银行参考汇率",
+    "value": "EUR/CNY 7.2381 · EUR/USD 1.0846",
+    "source": "欧洲中央银行",
+    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+    "tag": "汇率",
+    "module": "碳价外部影响因素",
+    "naturalKey": "a520efbc3223dd7c76b36f1db48520c3",
+    "contentHash": "f33c1ca2dd0a84699269d36f23bbc1e1f67b5b51e5f1fae55314452dbe722c14",
+    "publisher": "欧洲中央银行",
+    "publishedAt": "2026-12-08",
+    "fetchedAt": "2026-12-09 05:30",
+    "parserVersion": "2026.08.21-v3",
+    "verificationStatus": "自动核验",
+    "firstSeenAt": "2026-12-09 05:30",
+    "lastSeenAt": "2026-12-09 05:30"
+  },
+  {
+    "date": "12-08",
+    "title": "浙江能源监管办组织开展“人工智能+”电力市场监管研究",
+    "value": "绿电绿证/电力市场动态",
+    "source": "国家能源局",
+    "url": "https://www.nea.gov.cn/20261208/a08baff415024650b54d18129dd90da9/c.html",
+    "tag": "绿电",
+    "module": "绿电绿证数据库",
+    "naturalKey": "c28d9bcb05a30a6ccce5d6a768a24fc3",
+    "contentHash": "31159271ba1716ae655c22a94a37dce147b93839b79db6c44e52cba5f33a4db2",
+    "publisher": "国家能源局",
+    "publishedAt": "2026-12-08",
+    "fetchedAt": "2026-12-09 05:30",
+    "parserVersion": "2026.08.21-v3",
+    "verificationStatus": "自动核验",
+    "firstSeenAt": "2026-12-09 05:30",
+    "lastSeenAt": "2026-12-09 05:30"
+  },
+  {
     "date": "12-07",
     "title": "全国CEA日行情",
     "value": "91.74元/吨 · 233.82万吨",
@@ -483,7 +555,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-12-08 07:08",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "12-07",
@@ -519,7 +591,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-12-08 07:08",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "12-04",
@@ -609,7 +681,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-12-05 02:14",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "12-04",
@@ -627,7 +699,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-12-05 02:14",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "12-04",
@@ -663,7 +735,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-12-05 02:14",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "12-04",
@@ -681,7 +753,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-12-05 02:14",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "12-04",
@@ -699,7 +771,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-12-05 02:14",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "12-04",
@@ -789,7 +861,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-12-03 19:51",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "12-01",
@@ -843,7 +915,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-12-03 19:51",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "12-01",
@@ -1041,7 +1113,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-11-28 03:07",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "11-27",
@@ -1167,7 +1239,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-11-27 03:11",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "11-26",
@@ -1437,7 +1509,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-11-21 01:55",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "11-20",
@@ -1905,7 +1977,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-11-12 01:19",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "11-11",
@@ -1941,7 +2013,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-11-12 01:19",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "11-10",
@@ -2085,7 +2157,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-11-10 03:57",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "11-09",
@@ -2103,7 +2175,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-11-10 03:57",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "11-09",
@@ -2841,7 +2913,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-08-21 17:36",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "10-24",
@@ -2859,7 +2931,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-08-21 17:36",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "10-24",
@@ -3417,7 +3489,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-10-16 22:06",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "10-16",
@@ -3435,7 +3507,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-10-16 22:06",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "10-16",
@@ -3453,7 +3525,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-10-16 22:06",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "10-16",
@@ -3471,7 +3543,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-10-16 22:06",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "10-16",
@@ -3777,7 +3849,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-10-10 23:30",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "10-10",
@@ -3795,7 +3867,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-10-10 23:30",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "10-10",
@@ -3813,7 +3885,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-10-10 23:30",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "10-10",
@@ -3831,7 +3903,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-10-10 23:30",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "10-09",
@@ -4371,7 +4443,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-09-23 22:19",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "09-23",
@@ -4389,7 +4461,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-09-23 22:19",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "09-23",
@@ -4569,7 +4641,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-09-21 23:59",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "09-20",
@@ -4587,7 +4659,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-09-21 23:59",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "09-20",
@@ -5361,7 +5433,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-09-03 21:44",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "09-03",
@@ -5379,7 +5451,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-09-03 21:44",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "09-03",
@@ -6477,7 +6549,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-08-21 17:36",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "07-24",
@@ -6531,7 +6603,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-08-21 17:36",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "07-14",
@@ -6549,7 +6621,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-08-21 17:36",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "06-26",
@@ -6675,7 +6747,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-08-21 17:36",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "01-07",
@@ -6693,7 +6765,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2026-09-15 22:24",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "01-01",
@@ -7035,7 +7107,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-12-08 07:08",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   },
   {
     "date": "—",
@@ -7053,6 +7125,6 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-12-08 07:08",
-    "lastSeenAt": "2026-12-08 07:08"
+    "lastSeenAt": "2026-12-09 05:30"
   }
 ]
