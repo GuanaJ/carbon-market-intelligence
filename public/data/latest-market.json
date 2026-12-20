@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T15:06:18.578Z",
-  "beijingTime": "2026-12-19 23:06",
-  "status": "official-direct",
+  "generatedAt": "2026-12-20T15:23:03.857Z",
+  "beijingTime": "2026-12-20 23:23",
+  "status": "partial",
   "source": {
     "name": "全国碳市场公开交易系统",
     "url": "https://shyx.cneeex.com/assets/json/dailyov.json",
