@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-20T15:23:03.857Z",
-  "beijingTime": "2026-12-20 23:23",
-  "status": "partial",
+  "generatedAt": "2026-12-21T19:17:28.460Z",
+  "beijingTime": "2026-12-22 03:17",
+  "status": "official-direct",
   "source": {
     "name": "全国碳市场公开交易系统",
     "url": "https://shyx.cneeex.com/assets/json/dailyov.json",
     "provenance": "官方直接采集"
   },
   "cea": {
-    "tradeDate": "2026-12-18",
-    "close": 89.09,
-    "changePct": 0.26,
-    "open": 88.88,
+    "tradeDate": "2026-12-21",
+    "close": 89.19,
+    "changePct": 0.11,
+    "open": 88.1,
     "high": 90,
-    "low": 88,
-    "volume": "292.88万吨",
-    "turnover": "2.62亿元",
+    "low": 88.1,
+    "volume": "211.42万吨",
+    "turnover": "1.86亿元",
     "unit": "元/吨"
   },
   "ccer": {
-    "tradeDate": "2026-12-18",
-    "average": 88.71,
-    "volumeTco2e": 34136,
-    "changePct": 1.19,
+    "tradeDate": "2026-12-21",
+    "average": 87.8,
+    "volumeTco2e": 70771,
+    "changePct": -1.03,
     "unit": "元/吨"
   }
 }

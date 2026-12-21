@@ -1,47 +1,42 @@
 {
   "version": 3,
   "parserVersion": "2026.08.21-v3",
-  "generatedAt": "2026-12-20T15:23:03.857Z",
-  "beijingTime": "2026-12-20 23:23",
-  "status": "partial",
+  "generatedAt": "2026-12-21T19:17:28.460Z",
+  "beijingTime": "2026-12-22 03:17",
+  "status": "complete",
   "collection": {
     "moduleCount": 9,
     "publicModuleCount": 8,
     "protectedModuleCount": 1,
     "sourceChecks": 15,
-    "successCount": 14,
-    "failedCount": 1,
-    "addedCount": 0,
+    "successCount": 15,
+    "failedCount": 0,
+    "addedCount": 11,
     "updatedCount": 1,
     "manualReviewCount": 1,
-    "totalRecordCount": 440
+    "totalRecordCount": 451
   },
   "market": {
     "cea": {
-      "tradeDate": "2026-12-18",
-      "close": 89.09,
-      "changePct": 0.26,
-      "open": 88.88,
+      "tradeDate": "2026-12-21",
+      "close": 89.19,
+      "changePct": 0.11,
+      "open": 88.1,
       "high": 90,
-      "low": 88,
-      "volume": "292.88万吨",
-      "turnover": "2.62亿元",
+      "low": 88.1,
+      "volume": "211.42万吨",
+      "turnover": "1.86亿元",
       "unit": "元/吨"
     },
     "ccer": {
-      "tradeDate": "2026-12-18",
-      "average": 88.71,
-      "volumeTco2e": 34136,
-      "changePct": 1.19,
+      "tradeDate": "2026-12-21",
+      "average": 87.8,
+      "volumeTco2e": 70771,
+      "changePct": -1.03,
       "unit": "元/吨"
     },
     "trend": {
       "近7日": [
-        {
-          "date": "12/10",
-          "cea": 90.12,
-          "ccer": 89.01
-        },
         {
           "date": "12/11",
           "cea": 89.98,
@@ -71,14 +66,14 @@
           "date": "12/18",
           "cea": 89.09,
           "ccer": 88.71
+        },
+        {
+          "date": "12/21",
+          "cea": 89.19,
+          "ccer": 87.8
         }
       ],
       "近30日": [
-        {
-          "date": "11/09",
-          "cea": 93.36,
-          "ccer": 94.07
-        },
         {
           "date": "11/10",
           "cea": 91.93,
@@ -221,6 +216,11 @@
           "date": "12/18",
           "cea": 89.09,
           "ccer": 88.71
+        },
+        {
+          "date": "12/21",
+          "cea": 89.19,
+          "ccer": 87.8
         }
       ],
       "近1年": [
@@ -258,26 +258,26 @@
         },
         {
           "date": "2026/12",
-          "ccer": 88.71,
-          "cea": 89.09
+          "ccer": 87.8,
+          "cea": 89.19
         }
       ]
     }
   },
   "modules": {
     "市场行情数据库": {
-      "status": "部分更新·失败项保留上次数据",
+      "status": "本次采集成功",
       "metrics": {
         "全国CEA日行情": {
-          "value": "89.09",
+          "value": "89.19",
           "unit": "元/吨",
-          "summary": "2026-12-18收盘；当日成交292.88万吨",
+          "summary": "2026-12-21收盘；当日成交211.42万吨",
           "source": "上海环境能源交易所"
         },
         "全国CCER日行情": {
-          "value": "88.71",
+          "value": "87.80",
           "unit": "元/吨",
-          "summary": "2026-12-18成交均价；成交34,136吨",
+          "summary": "2026-12-21成交均价；成交70,771吨",
           "source": "全国CCER交易系统"
         },
         "区域试点碳市场": {
@@ -287,19 +287,19 @@
           "source": "地方交易机构"
         },
         "成交量与成交额": {
-          "value": "292.88万吨",
+          "value": "211.42万吨",
           "unit": "CEA",
-          "summary": "成交额2.62亿元",
+          "summary": "成交额1.86亿元",
           "source": "上海环境能源交易所"
         },
         "价差与基差": {
-          "value": "0.38",
+          "value": "1.39",
           "unit": "元/吨",
           "summary": "CEA收盘价减CCER成交均价。",
           "source": "平台计算"
         },
         "历史价格序列": {
-          "value": "0",
+          "value": "59",
           "unit": "个交易日",
           "summary": "CCER官方近90日文件中的可核验交易日。",
           "source": "全国CCER交易系统"
@@ -307,17 +307,17 @@
       },
       "records": [
         {
-          "date": "12-18",
+          "date": "12-21",
           "title": "全国CEA日行情",
-          "value": "89.09元/吨 · 292.88万吨",
+          "value": "89.19元/吨 · 211.42万吨",
           "source": "上海环境能源交易所",
           "url": "https://shyx.cneeex.com/assets/json/dailyov.json",
           "tag": "CEA"
         },
         {
-          "date": "12-18",
+          "date": "12-21",
           "title": "全国CCER日行情",
-          "value": "88.71元/吨 · 34,136吨",
+          "value": "87.80元/吨 · 70,771吨",
           "source": "全国CCER交易系统",
           "url": "https://www.ccer.com.cn/",
           "tag": "CCER"
@@ -366,6 +366,22 @@
       },
       "records": [
         {
+          "date": "12-21",
+          "title": "关于发布《温室气体自愿减排项目方法学 低值废塑料化学再生（CCER—05—001—V01）》等2项方法学的通知",
+          "value": "配额/履约公开信息",
+          "source": "生态环境部",
+          "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261221_1190251.html",
+          "tag": "履约"
+        },
+        {
+          "date": "12-18",
+          "title": "关于发布《温室气体自愿减排项目方法学 可再生能源合成氨（CCER—04—001—V01）》等5项方法学的通知",
+          "value": "配额/履约公开信息",
+          "source": "生态环境部",
+          "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261218_1190217.html",
+          "tag": "履约"
+        },
+        {
           "date": "12-18",
           "title": "关于发布《温室气体自愿减排项目方法学 矿山运输用车电动化（CCER—08—001—V01）》的通知",
           "value": "配额/履约公开信息",
@@ -407,26 +423,10 @@
         },
         {
           "date": "10-10",
-          "title": "关于发布《温室气体自愿减排项目方法学 红树林营造（CCER—14—002—V02）》的通知",
-          "value": "配额/履约公开信息",
-          "source": "生态环境部",
-          "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202610/t20261010_1175958.html",
-          "tag": "履约"
-        },
-        {
-          "date": "10-10",
           "title": "关于发布《温室气体自愿减排项目方法学 造林碳汇（CCER—14—001—V02）》的通知",
           "value": "配额/履约公开信息",
           "source": "生态环境部",
           "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202610/t20261010_1175960.html",
-          "tag": "履约"
-        },
-        {
-          "date": "09-23",
-          "title": "两部门联合部署全国碳市场重点排放单位碳排放计量审查摸底工作",
-          "value": "配额/履约公开信息",
-          "source": "生态环境部",
-          "url": "https://www.mee.gov.cn/ywgz/ydqhbh/wsqtkz/202609/t20260923_1174316.shtml",
           "tag": "履约"
         }
       ]
@@ -437,11 +437,11 @@
         "项目登记公示": {
           "value": "49",
           "unit": "个",
-          "summary": "另有25个项目处于公开公示。",
+          "summary": "另有26个项目处于公开公示。",
           "source": "全国CCER注册登记系统"
         },
         "减排量登记": {
-          "value": "30",
+          "value": "31",
           "unit": "个项目",
           "summary": "另有0个减排量申请处于公开公示。",
           "source": "全国CCER注册登记系统"
@@ -506,6 +506,14 @@
         },
         {
           "date": "当前",
+          "title": "中广核惠州港口一期250兆瓦海上风电项目",
+          "value": "已登记",
+          "source": "全国CCER注册登记系统",
+          "url": "https://ccer.cets.org.cn/",
+          "tag": "减排量"
+        },
+        {
+          "date": "当前",
           "title": "盐城国能大丰H5#206.4MW海上风电项目",
           "value": "已登记",
           "source": "全国CCER注册登记系统",
@@ -515,14 +523,6 @@
         {
           "date": "当前",
           "title": "国家电投揭阳神泉一315.5MW海上风电项目",
-          "value": "已登记",
-          "source": "全国CCER注册登记系统",
-          "url": "https://ccer.cets.org.cn/",
-          "tag": "减排量"
-        },
-        {
-          "date": "当前",
-          "title": "中广核江苏如东H8#300MW海上风电项目",
           "value": "已登记",
           "source": "全国CCER注册登记系统",
           "url": "https://ccer.cets.org.cn/",
@@ -596,6 +596,22 @@
       },
       "records": [
         {
+          "date": "12-21",
+          "title": "关于发布《温室气体自愿减排项目方法学 低值废塑料化学再生（CCER—05—001—V01）》等2项方法学的通知",
+          "value": "政策/市场规则更新",
+          "source": "生态环境部",
+          "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261221_1190251.html",
+          "tag": "政策"
+        },
+        {
+          "date": "12-18",
+          "title": "关于发布《温室气体自愿减排项目方法学 可再生能源合成氨（CCER—04—001—V01）》等5项方法学的通知",
+          "value": "政策/市场规则更新",
+          "source": "生态环境部",
+          "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261218_1190217.html",
+          "tag": "政策"
+        },
+        {
           "date": "12-18",
           "title": "关于发布《温室气体自愿减排项目方法学 矿山运输用车电动化（CCER—08—001—V01）》的通知",
           "value": "政策/市场规则更新",
@@ -637,26 +653,10 @@
         },
         {
           "date": "10-10",
-          "title": "关于发布《温室气体自愿减排项目方法学 红树林营造（CCER—14—002—V02）》的通知",
-          "value": "政策/市场规则更新",
-          "source": "生态环境部",
-          "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202610/t20261010_1175958.html",
-          "tag": "政策"
-        },
-        {
-          "date": "10-10",
           "title": "关于发布《温室气体自愿减排项目方法学 造林碳汇（CCER—14—001—V02）》的通知",
           "value": "政策/市场规则更新",
           "source": "生态环境部",
           "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202610/t20261010_1175960.html",
-          "tag": "政策"
-        },
-        {
-          "date": "09-23",
-          "title": "两部门联合部署全国碳市场重点排放单位碳排放计量审查摸底工作",
-          "value": "政策/市场规则更新",
-          "source": "生态环境部",
-          "url": "https://www.mee.gov.cn/ywgz/ydqhbh/wsqtkz/202609/t20260923_1174316.shtml",
           "tag": "政策"
         },
         {
@@ -703,21 +703,21 @@
           "source": "国家发展改革委"
         },
         "电力与发电量": {
-          "value": "4",
+          "value": "5",
           "unit": "条动态",
           "summary": "国家能源局电力市场公开动态。",
           "source": "国家能源局"
         },
         "气温与降水": {
-          "value": "-5.3℃ / 0mm",
+          "value": "-6.9℃ / 0mm",
           "unit": "北京代表点",
-          "summary": "10米风速1km/h。",
+          "summary": "10米风速7.4km/h。",
           "source": "Open-Meteo"
         },
         "宏观指标": {
-          "value": "7.1757",
+          "value": "7.1782",
           "unit": "EUR/CNY",
-          "summary": "ECB 2026-12-18参考汇率；EUR/USD 1.0704。",
+          "summary": "ECB 2026-12-21参考汇率；EUR/USD 1.0707。",
           "source": "欧洲中央银行"
         },
         "EUA联动": {
@@ -735,9 +735,9 @@
       },
       "records": [
         {
-          "date": "12-18",
+          "date": "12-21",
           "title": "欧洲中央银行参考汇率",
-          "value": "EUR/CNY 7.1757 · EUR/USD 1.0704",
+          "value": "EUR/CNY 7.1782 · EUR/USD 1.0707",
           "source": "欧洲中央银行",
           "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
           "tag": "汇率"
@@ -745,7 +745,7 @@
         {
           "date": "当前",
           "title": "北京代表点气象",
-          "value": "-5.3℃ · 降水0mm · 风速1km/h",
+          "value": "-6.9℃ · 降水0mm · 风速7.4km/h",
           "source": "Open-Meteo",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=39.9&longitude=116.4&current=temperature_2m,precipitation,wind_speed_10m&timezone=Asia%2FShanghai",
           "tag": "气象"
@@ -783,19 +783,19 @@
           "tag": "能源"
         },
         {
+          "date": "12-21",
+          "title": "宁夏回族自治区发展改革委组织召开2027年电力市场建设工作会议",
+          "value": "能源/宏观政策信号",
+          "source": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xwdt/dt/dfdt/202612/t20261221_1410732.html",
+          "tag": "能源"
+        },
+        {
           "date": "12-17",
           "title": "《关于核发核电零碳电力证书的通知》解读",
           "value": "能源/宏观政策信号",
           "source": "国家发展改革委",
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261217_1410681.html",
-          "tag": "能源"
-        },
-        {
-          "date": "12-17",
-          "title": "关于核发核电零碳电力证书的通知(发改能源〔2026〕1770号)",
-          "value": "能源/宏观政策信号",
-          "source": "国家发展改革委",
-          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261217_1410678.html",
           "tag": "能源"
         }
       ]
@@ -1003,6 +1003,14 @@
           "tag": "月度"
         },
         {
+          "date": "12-21",
+          "title": "2026年11月中国绿证价格指数",
+          "value": "绿电绿证/电力市场动态",
+          "source": "国家能源局",
+          "url": "https://www.nea.gov.cn/20261221/2073ef25c2764e7c9b175bfb49e8cb81/c.html",
+          "tag": "绿证"
+        },
+        {
           "date": "11-27",
           "title": "国家能源局发布2026年10月全国可再生能源绿色电力证书核发及交易数据",
           "value": "绿电绿证/电力市场动态",
@@ -1019,12 +1027,12 @@
           "tag": "绿电"
         },
         {
-          "date": "11-20",
-          "title": "2026年10月中国绿证价格指数",
+          "date": "12-21",
+          "title": "国家能源局关于电力市场典型违规案件的通报",
           "value": "绿电绿证/电力市场动态",
           "source": "国家能源局",
-          "url": "https://www.nea.gov.cn/20261120/96084b2564ba4e46aa8774ece7573480/c.html",
-          "tag": "绿证"
+          "url": "https://www.nea.gov.cn/20261221/9d8d5a6c1f8b44f0869e19ae0ebea989/c.html",
+          "tag": "绿电"
         },
         {
           "date": "01-07",
@@ -1057,123 +1065,11 @@
           "source": "国家能源局",
           "url": "https://www.nea.gov.cn/fywtjd/dljg.html",
           "tag": "绿电"
-        },
-        {
-          "date": "—",
-          "title": "可再生能源发电项目信息管理系统",
-          "value": "绿电绿证/电力市场动态",
-          "source": "国家能源局",
-          "url": "https://sso.renewable.org.cn/",
-          "tag": "绿电"
         }
       ]
     }
   },
   "sources": [
-    {
-      "code": "ZERO-POLICY",
-      "name": "国务院政策（生态环境部发布）",
-      "type": "零碳园区与工厂目标",
-      "url": "https://www.mee.gov.cn/zcwj/gwywj/202607/t20260714_1161655.shtml",
-      "status": "成功",
-      "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
-      "records": 1,
-      "parserVersion": "2026.08.21-v3",
-      "contentHash": "7cdcb75f16ccfa7a0b95abede1b06c839dc5fa25c1c88a08002c58dfeaf09949",
-      "latencyMs": 1186
-    },
-    {
-      "code": "MEE-CARBON",
-      "name": "生态环境部",
-      "type": "碳市场政策与履约",
-      "url": "https://www.mee.gov.cn/ywgz/ydqhbh/wsqtkz/",
-      "status": "成功",
-      "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
-      "records": 8,
-      "parserVersion": "2026.08.21-v3",
-      "contentHash": "afce4e12dfcdbf982322e9f70134f6db2c8ee6ccc2b8cfc1ee167df6c57772a0",
-      "latencyMs": 1317
-    },
-    {
-      "code": "MEE-LOCAL",
-      "name": "生态环境部地方动态",
-      "type": "园区与工厂动态",
-      "url": "https://www.mee.gov.cn/ywdt/dfnews/",
-      "status": "成功",
-      "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
-      "records": 8,
-      "parserVersion": "2026.08.21-v3",
-      "contentHash": "4faf52c57ed31576832f0fe31f25fc151ad761fd02c400d7ca47b0ea7ee143fc",
-      "latencyMs": 1490
-    },
-    {
-      "code": "CCER-TRADE",
-      "name": "全国CCER交易系统",
-      "type": "CCER近90日行情",
-      "url": "https://www.ccer.com.cn/wcm/ccer/data/90-first.json",
-      "status": "失败·保留上次数据",
-      "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
-      "records": 0,
-      "parserVersion": "2026.08.21-v3",
-      "error": "fetch failed",
-      "latencyMs": 1528
-    },
-    {
-      "code": "OPEN-METEO",
-      "name": "Open-Meteo",
-      "type": "北京代表性气象",
-      "url": "https://api.open-meteo.com/v1/forecast?latitude=39.9&longitude=116.4&current=temperature_2m,precipitation,wind_speed_10m&timezone=Asia%2FShanghai",
-      "status": "成功",
-      "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
-      "records": 1,
-      "parserVersion": "2026.08.21-v3",
-      "contentHash": "d2dd95e0fee4e4443dc5af43d33e0b63912488f7f9adf57d27cc16d633833156",
-      "latencyMs": 1734
-    },
-    {
-      "code": "NEA",
-      "name": "国家能源局",
-      "type": "绿电绿证与电力",
-      "url": "https://www.nea.gov.cn/",
-      "status": "成功",
-      "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
-      "records": 8,
-      "parserVersion": "2026.08.21-v3",
-      "contentHash": "3e8e8793d7e1d0b264b429549a535a014d829ad71ca13c83dd3ba1e1bc6b27da",
-      "latencyMs": 1870
-    },
-    {
-      "code": "ECB",
-      "name": "欧洲中央银行",
-      "type": "欧元汇率",
-      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-      "status": "成功",
-      "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
-      "records": 1,
-      "parserVersion": "2026.08.21-v3",
-      "contentHash": "d0f0786cd3e861428b276b4541f9c24523c286fbdf9ca9ccb7cd80f08f55c552",
-      "latencyMs": 1902
-    },
-    {
-      "code": "NDRC",
-      "name": "国家发展改革委",
-      "type": "能源与宏观政策",
-      "url": "https://www.ndrc.gov.cn/",
-      "status": "成功",
-      "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
-      "records": 8,
-      "parserVersion": "2026.08.21-v3",
-      "contentHash": "ea646587491e35cf1020c825ad34f67d7d13b95ab2098410b4bc31fefb34a749",
-      "latencyMs": 2098
-    },
     {
       "code": "CNEEEX",
       "name": "上海环境能源交易所",
@@ -1181,11 +1077,24 @@
       "url": "https://shyx.cneeex.com/assets/json/dailyov.json",
       "status": "成功",
       "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
+      "fetchedAt": "2026-12-22 03:17",
       "records": 1,
       "parserVersion": "2026.08.21-v3",
-      "contentHash": "b92aaf7dd348f8797ad79f3080e3c876c2a115b6f82a12cb14a82d9e7e83f1a5",
-      "latencyMs": 2249
+      "contentHash": "305d534a8edde74d58487d65554ca96fea7a36fe7a9db82533777cac466f131e",
+      "latencyMs": 1736
+    },
+    {
+      "code": "CCER-TRADE",
+      "name": "全国CCER交易系统",
+      "type": "CCER近90日行情",
+      "url": "https://www.ccer.com.cn/wcm/ccer/data/90-first.json",
+      "status": "成功",
+      "provenance": "官方直接采集",
+      "fetchedAt": "2026-12-22 03:17",
+      "records": 64,
+      "parserVersion": "2026.08.21-v3",
+      "contentHash": "62e95a65d48b45809c2db797e0168f32a1dd423d29ff5f85b9e244ec646d7a6b",
+      "latencyMs": 2178
     },
     {
       "code": "CCER-METHOD",
@@ -1194,63 +1103,76 @@
       "url": "https://ccer.cets.org.cn/api/methodology/host/methodologVisit/20",
       "status": "成功",
       "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
+      "fetchedAt": "2026-12-22 03:17",
       "records": 12,
       "parserVersion": "2026.08.21-v3",
       "contentHash": "d0dd6af7efc884374b10f98215159f98a665993833ecdfb63a1d1a41f0220c5e",
-      "latencyMs": 2373
+      "latencyMs": 2328
     },
     {
-      "code": "CCER-REG-2",
-      "name": "全国CCER注册登记系统",
-      "type": "公开查询 2",
-      "url": "https://ccer.cets.org.cn/api/projectmanage/open/getOpeningApply",
+      "code": "MEE-CARBON",
+      "name": "生态环境部",
+      "type": "碳市场政策与履约",
+      "url": "https://www.mee.gov.cn/ywgz/ydqhbh/wsqtkz/",
       "status": "成功",
       "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
-      "records": 1,
+      "fetchedAt": "2026-12-22 03:17",
+      "records": 8,
       "parserVersion": "2026.08.21-v3",
-      "contentHash": "8ab9794dc14c3c1dc834b62aaa6b075d1a0af2bbc6bf00ad39e48ea12fb1ec37",
-      "latencyMs": 3016
+      "contentHash": "0d584ea9459b77b5726d46745246a3f7aa2c268f0646667ebe96d11b19ab4683",
+      "latencyMs": 2878
     },
     {
-      "code": "CCER-REG-1",
-      "name": "全国CCER注册登记系统",
-      "type": "公开查询 1",
-      "url": "https://ccer.cets.org.cn/api/projectmanage/open/getOpeningApply",
+      "code": "MEE-LOCAL",
+      "name": "生态环境部地方动态",
+      "type": "园区与工厂动态",
+      "url": "https://www.mee.gov.cn/ywdt/dfnews/",
       "status": "成功",
       "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
-      "records": 1,
+      "fetchedAt": "2026-12-22 03:17",
+      "records": 8,
       "parserVersion": "2026.08.21-v3",
-      "contentHash": "3e886c67d88200b513810d65e13c7d169de37ade3f995e903efc9ebe5ce10cf6",
-      "latencyMs": 3275
+      "contentHash": "4faf52c57ed31576832f0fe31f25fc151ad761fd02c400d7ca47b0ea7ee143fc",
+      "latencyMs": 2920
     },
     {
-      "code": "CCER-REG-4",
-      "name": "全国CCER注册登记系统",
-      "type": "公开查询 4",
-      "url": "https://ccer.cets.org.cn/api/projectmanage/open/getOpeningApply",
+      "code": "ZERO-POLICY",
+      "name": "国务院政策（生态环境部发布）",
+      "type": "零碳园区与工厂目标",
+      "url": "https://www.mee.gov.cn/zcwj/gwywj/202607/t20260714_1161655.shtml",
       "status": "成功",
       "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
+      "fetchedAt": "2026-12-22 03:17",
       "records": 1,
       "parserVersion": "2026.08.21-v3",
-      "contentHash": "f65a59ab5250cc37b4ef62df6e11b2ff2e1aac573cf6adc1ec83e84ea04ca430",
-      "latencyMs": 3308
+      "contentHash": "7cdcb75f16ccfa7a0b95abede1b06c839dc5fa25c1c88a08002c58dfeaf09949",
+      "latencyMs": 2937
     },
     {
-      "code": "CCER-REG-3",
-      "name": "全国CCER注册登记系统",
-      "type": "公开查询 3",
-      "url": "https://ccer.cets.org.cn/api/projectmanage/open/getOpeningApply",
+      "code": "NEA",
+      "name": "国家能源局",
+      "type": "绿电绿证与电力",
+      "url": "https://www.nea.gov.cn/",
       "status": "成功",
       "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
+      "fetchedAt": "2026-12-22 03:17",
+      "records": 8,
+      "parserVersion": "2026.08.21-v3",
+      "contentHash": "3c31b69df9866f0a29688a4b7df12e8b70fa9727d492a5e2759a1f028d50b201",
+      "latencyMs": 3438
+    },
+    {
+      "code": "OPEN-METEO",
+      "name": "Open-Meteo",
+      "type": "北京代表性气象",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=39.9&longitude=116.4&current=temperature_2m,precipitation,wind_speed_10m&timezone=Asia%2FShanghai",
+      "status": "成功",
+      "provenance": "官方直接采集",
+      "fetchedAt": "2026-12-22 03:17",
       "records": 1,
       "parserVersion": "2026.08.21-v3",
-      "contentHash": "74b4bb208ce95f5a92ee088109d1f855b4617188182ef16f01ce9990d4887cfc",
-      "latencyMs": 3718
+      "contentHash": "e4ac7382b31d5fbd846cf0af6849dabab5f2a07eb1aece3d7b1d69aea593eade",
+      "latencyMs": 3724
     },
     {
       "code": "NEA-GREEN",
@@ -1259,11 +1181,89 @@
       "url": "https://www.nea.gov.cn/20260724/d35b8a39fb724572b3d3ce3cbed9d4e9/c.html",
       "status": "成功",
       "provenance": "官方直接采集",
-      "fetchedAt": "2026-12-20 23:23",
+      "fetchedAt": "2026-12-22 03:17",
       "records": 1,
       "parserVersion": "2026.08.21-v3",
       "contentHash": "942cf18a31d3a5468eaa447bed310b8956839d0f34edc0a60cbd8017f5aebcbc",
-      "latencyMs": 3901
+      "latencyMs": 3848
+    },
+    {
+      "code": "ECB",
+      "name": "欧洲中央银行",
+      "type": "欧元汇率",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "status": "成功",
+      "provenance": "官方直接采集",
+      "fetchedAt": "2026-12-22 03:17",
+      "records": 1,
+      "parserVersion": "2026.08.21-v3",
+      "contentHash": "646e62edf90532282492b7cfa6391aacc8c91068bf59dbf8d0c0ac4d17e4639e",
+      "latencyMs": 3875
+    },
+    {
+      "code": "NDRC",
+      "name": "国家发展改革委",
+      "type": "能源与宏观政策",
+      "url": "https://www.ndrc.gov.cn/",
+      "status": "成功",
+      "provenance": "官方直接采集",
+      "fetchedAt": "2026-12-22 03:17",
+      "records": 8,
+      "parserVersion": "2026.08.21-v3",
+      "contentHash": "af71307ad923dbd25cefbd6b6ad2fda5acf6573343688d993fa5ce654124d793",
+      "latencyMs": 4756
+    },
+    {
+      "code": "CCER-REG-2",
+      "name": "全国CCER注册登记系统",
+      "type": "公开查询 2",
+      "url": "https://ccer.cets.org.cn/api/projectmanage/open/getOpeningApply",
+      "status": "成功",
+      "provenance": "官方直接采集",
+      "fetchedAt": "2026-12-22 03:17",
+      "records": 1,
+      "parserVersion": "2026.08.21-v3",
+      "contentHash": "8ab9794dc14c3c1dc834b62aaa6b075d1a0af2bbc6bf00ad39e48ea12fb1ec37",
+      "latencyMs": 4837
+    },
+    {
+      "code": "CCER-REG-4",
+      "name": "全国CCER注册登记系统",
+      "type": "公开查询 4",
+      "url": "https://ccer.cets.org.cn/api/projectmanage/open/getOpeningApply",
+      "status": "成功",
+      "provenance": "官方直接采集",
+      "fetchedAt": "2026-12-22 03:17",
+      "records": 1,
+      "parserVersion": "2026.08.21-v3",
+      "contentHash": "a5bc579832561010f81b09e39b666fda3e408ba736edc7303d071f24327df798",
+      "latencyMs": 5296
+    },
+    {
+      "code": "CCER-REG-1",
+      "name": "全国CCER注册登记系统",
+      "type": "公开查询 1",
+      "url": "https://ccer.cets.org.cn/api/projectmanage/open/getOpeningApply",
+      "status": "成功",
+      "provenance": "官方直接采集",
+      "fetchedAt": "2026-12-22 03:17",
+      "records": 1,
+      "parserVersion": "2026.08.21-v3",
+      "contentHash": "22927c6a90791e8c2a1947bc837ee046930ae92ee432c00d0cb04bd42cc302fd",
+      "latencyMs": 5305
+    },
+    {
+      "code": "CCER-REG-3",
+      "name": "全国CCER注册登记系统",
+      "type": "公开查询 3",
+      "url": "https://ccer.cets.org.cn/api/projectmanage/open/getOpeningApply",
+      "status": "成功",
+      "provenance": "官方直接采集",
+      "fetchedAt": "2026-12-22 03:17",
+      "records": 1,
+      "parserVersion": "2026.08.21-v3",
+      "contentHash": "74b4bb208ce95f5a92ee088109d1f855b4617188182ef16f01ce9990d4887cfc",
+      "latencyMs": 7108
     }
   ]
 }
