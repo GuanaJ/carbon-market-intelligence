@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T19:39:03.920Z",
-  "beijingTime": "2026-12-31 03:39",
+  "generatedAt": "2026-12-31T17:25:48.387Z",
+  "beijingTime": "2027-01-01 01:25",
   "status": "official-direct",
   "source": {
     "name": "全国碳市场公开交易系统",
@@ -8,21 +8,21 @@
     "provenance": "官方直接采集"
   },
   "cea": {
-    "tradeDate": "2026-12-30",
-    "close": 89.83,
-    "changePct": -1.01,
-    "open": 90.5,
-    "high": 90.6,
-    "low": 89.31,
-    "volume": "106.78万吨",
-    "turnover": "9,058.32万元",
+    "tradeDate": "2026-12-31",
+    "close": 90.98,
+    "changePct": 1.28,
+    "open": 91,
+    "high": 91.99,
+    "low": 90,
+    "volume": "27.59万吨",
+    "turnover": "2,509.66万元",
     "unit": "元/吨"
   },
   "ccer": {
-    "tradeDate": "2026-12-30",
-    "average": 92.28,
-    "volumeTco2e": 55452,
-    "changePct": 3.66,
+    "tradeDate": "2026-12-31",
+    "average": 88.8,
+    "volumeTco2e": 20001,
+    "changePct": -3.77,
     "unit": "元/吨"
   }
 }
