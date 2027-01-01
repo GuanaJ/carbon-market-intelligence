@@ -15,7 +15,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "待人工核验",
     "firstSeenAt": "2026-08-21 17:36",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "当前",
@@ -128,20 +128,20 @@
   {
     "date": "当前",
     "title": "北京代表点气象",
-    "value": "-11.7℃ · 降水0mm · 风速4km/h",
+    "value": "-6℃ · 降水0mm · 风速3.6km/h",
     "source": "Open-Meteo",
     "url": "https://api.open-meteo.com/v1/forecast?latitude=39.9&longitude=116.4&current=temperature_2m,precipitation,wind_speed_10m&timezone=Asia%2FShanghai",
     "tag": "气象",
     "module": "碳价外部影响因素",
     "naturalKey": "40d8be334a55af18681ecb043fd1ba37",
-    "contentHash": "e566be358bc88fc63f5298d07bbd326d52a5dc2c797a185f13b3ae2460082ffe",
+    "contentHash": "88d9ce7959c15e78f7f3549bd9357036f1e57a2ac41c2802a8f289e5a8911133",
     "publisher": "Open-Meteo",
     "publishedAt": null,
-    "fetchedAt": "2027-01-01 01:25",
+    "fetchedAt": "2027-01-02 01:38",
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-08-21 17:36",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "当前",
@@ -159,7 +159,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-09-02 21:46",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "当前",
@@ -177,7 +177,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-09-02 21:46",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "当前",
@@ -285,7 +285,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-11-06 01:31",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "当前",
@@ -303,7 +303,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-11-07 00:52",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "当前",
@@ -321,7 +321,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-11-26 03:30",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "当前",
@@ -357,7 +357,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-12-03 19:51",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "当前",
@@ -375,7 +375,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-12-22 03:17",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-31",
@@ -393,7 +393,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-31",
@@ -411,7 +411,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-31",
@@ -429,7 +429,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-31",
@@ -447,7 +447,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-31",
@@ -465,7 +465,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-31",
@@ -483,7 +483,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-31",
@@ -501,7 +501,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-31",
@@ -519,7 +519,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-30",
@@ -537,7 +537,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-30",
@@ -555,7 +555,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-30",
@@ -573,7 +573,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-30",
@@ -591,7 +591,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-28",
@@ -609,7 +609,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-28",
@@ -627,7 +627,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-28",
@@ -645,7 +645,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-28",
@@ -663,7 +663,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-21",
@@ -681,7 +681,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-21",
@@ -699,7 +699,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-21",
@@ -717,7 +717,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-21",
@@ -735,7 +735,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-18",
@@ -753,7 +753,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-18",
@@ -771,7 +771,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-18",
@@ -789,7 +789,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-18",
@@ -807,7 +807,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-17",
@@ -825,7 +825,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-17",
@@ -843,7 +843,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-16",
@@ -861,7 +861,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-16",
@@ -879,7 +879,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-07",
@@ -897,7 +897,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-07",
@@ -915,7 +915,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "11-09",
@@ -933,7 +933,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "11-09",
@@ -951,7 +951,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "10-24",
@@ -969,7 +969,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "10-24",
@@ -987,7 +987,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "07-24",
@@ -1005,7 +1005,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "07-14",
@@ -1023,7 +1023,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "07-14",
@@ -1041,7 +1041,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "01-12",
@@ -1059,7 +1059,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "自动核验",
     "firstSeenAt": "2027-01-01 01:25",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "12-30",
@@ -9249,7 +9249,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-11-17 03:45",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "—",
@@ -9267,7 +9267,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-11-19 02:17",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "—",
@@ -9285,7 +9285,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-11-24 05:36",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "—",
@@ -9375,7 +9375,7 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-12-29 04:14",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   },
   {
     "date": "—",
@@ -9393,6 +9393,6 @@
     "parserVersion": "2026.08.21-v3",
     "verificationStatus": "来源已核验·发布时间待补",
     "firstSeenAt": "2026-12-30 01:28",
-    "lastSeenAt": "2027-01-01 01:25"
+    "lastSeenAt": "2027-01-02 01:38"
   }
 ]

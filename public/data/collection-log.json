@@ -1,5 +1,20 @@
 [
   {
+    "generatedAt": "2027-01-01T17:38:43.040Z",
+    "beijingTime": "2027-01-02 01:38",
+    "status": "partial",
+    "moduleCount": 9,
+    "publicModuleCount": 8,
+    "protectedModuleCount": 1,
+    "sourceChecks": 15,
+    "successCount": 14,
+    "failedCount": 1,
+    "addedCount": 0,
+    "updatedCount": 1,
+    "manualReviewCount": 1,
+    "totalRecordCount": 522
+  },
+  {
     "generatedAt": "2026-12-31T17:25:48.387Z",
     "beijingTime": "2027-01-01 01:25",
     "status": "complete",
@@ -880,21 +895,6 @@
     "successCount": 14,
     "failedCount": 1,
     "addedCount": 0,
-    "updatedCount": 1,
-    "manualReviewCount": 1,
-    "totalRecordCount": 267
-  },
-  {
-    "generatedAt": "2026-10-31T15:27:07.665Z",
-    "beijingTime": "2026-10-31 23:27",
-    "status": "complete",
-    "moduleCount": 9,
-    "publicModuleCount": 8,
-    "protectedModuleCount": 1,
-    "sourceChecks": 15,
-    "successCount": 15,
-    "failedCount": 0,
-    "addedCount": 1,
     "updatedCount": 1,
     "manualReviewCount": 1,
     "totalRecordCount": 267
